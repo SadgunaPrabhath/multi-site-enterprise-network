@@ -80,7 +80,7 @@ print('720 ordered WAN graph paths passed. Nine router removals leave surviving 
 print('Offline checks only. See evidence/ for the separate Packet Tracer run.')
 # Reconcile the saved Packet Tracer state with the intended inventory.
 from hashlib import sha256
-assert sha256(Path('AEGIS.pkt').read_bytes()).hexdigest()=='18753b4c24e3d16a97f6d0ffab6862d640d57ffe3c6fea2cce8e479d510df7b8'
+assert sha256(Path('multi-site-enterprise-network.pkt').read_bytes()).hexdigest()=='18753b4c24e3d16a97f6d0ffab6862d640d57ffe3c6fea2cce8e479d510df7b8'
 def expand(x):
  return x.replace('Gi','GigabitEthernet').replace('Fa','FastEthernet')
 actual=read('evidence/cabling')

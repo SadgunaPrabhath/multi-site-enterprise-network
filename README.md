@@ -1,10 +1,12 @@
-# AEGIS | Seven-site enterprise network
+# Multi-Site Enterprise Network Design and Automated Validation
 
 **Sadguna Prabhath** · Cisco Packet Tracer 9.0.1 · Python 3.11
 
 When Mumbai lost its shortest path to Hyderabad, OSPF routed traffic through London. The route cost rose from 2 to 8 and all five repeat pings reached HQ. Removing the primary HQ router briefly interrupted three paths. All seven recovered.
 
-[Lab](AEGIS.pkt) · [Engineering report](REPORT.md) · [Probe matrix](evidence/probes.csv) · [Configurations](configs) · [Running state](evidence/running)
+[Lab](multi-site-enterprise-network.pkt) · [Engineering report](REPORT.md) · [Probe matrix](evidence/probes.csv) · [Configurations](configs) · [Running state](evidence/running)
+
+[Case study](multi-site-enterprise-network-case-study.pdf) · [29-second demo](multi-site-enterprise-network-demo.mp4)
 
 ## WAN architecture
 
@@ -22,7 +24,7 @@ Solid links form the OSPF ring. Each dashed path uses the first local access swi
 
 ## Demonstration
 
-1. Open AEGIS.pkt in Realtime and zoom out. Allow about two simulated minutes for DHCP and OSPF. Confirm two FULL neighbors on MUM-R1 with **show ip ospf neighbor**.
+1. Open multi-site-enterprise-network.pkt in Realtime and zoom out. Allow about two simulated minutes for DHCP and OSPF. Confirm two FULL neighbors on MUM-R1 with **show ip ospf neighbor**.
 2. On MUM-IT-1 open Desktop > Command Prompt. Run **ipconfig**, **ping dr.aegis.test** and **ping 203.0.113.10**. Repeat after initial ARP resolution. Retain both results.
 3. Send a Simple PDU from HQ-HR-1 to HQ-SRV1 and then HQ-FIN-1. Expect success and failure respectively.
 4. Perform the [failure drill](REPORT.md#failure-drill) on a copy. Reopen the original to reset.

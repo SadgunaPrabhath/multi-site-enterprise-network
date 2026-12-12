@@ -5,7 +5,7 @@ def run(root):
  return subprocess.run([sys.executable,'verify.py'],cwd=root,capture_output=True,text=True)
 with tempfile.TemporaryDirectory() as work:
  root=Path(work)
- for file in ['verify.py','hosts.csv','links.csv','AEGIS.pkt']:
+ for file in ['verify.py','hosts.csv','links.csv','multi-site-enterprise-network.pkt']:
   shutil.copy(file,root)
  for folder in ['configs','evidence']:
   shutil.copytree(folder,root/folder)
