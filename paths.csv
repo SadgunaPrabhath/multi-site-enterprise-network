@@ -1,0 +1,721 @@
+removed_edge,from,to,model
+,DR-R1,DR-R2,connected
+,DR-R1,HQ-R1,connected
+,DR-R1,HQ-R2,connected
+,DR-R1,LON-R1,connected
+,DR-R1,MUM-R1,connected
+,DR-R1,SEA-R1,connected
+,DR-R1,SIN-R1,connected
+,DR-R1,TYO-R1,connected
+,DR-R2,DR-R1,connected
+,DR-R2,HQ-R1,connected
+,DR-R2,HQ-R2,connected
+,DR-R2,LON-R1,connected
+,DR-R2,MUM-R1,connected
+,DR-R2,SEA-R1,connected
+,DR-R2,SIN-R1,connected
+,DR-R2,TYO-R1,connected
+,HQ-R1,DR-R1,connected
+,HQ-R1,DR-R2,connected
+,HQ-R1,HQ-R2,connected
+,HQ-R1,LON-R1,connected
+,HQ-R1,MUM-R1,connected
+,HQ-R1,SEA-R1,connected
+,HQ-R1,SIN-R1,connected
+,HQ-R1,TYO-R1,connected
+,HQ-R2,DR-R1,connected
+,HQ-R2,DR-R2,connected
+,HQ-R2,HQ-R1,connected
+,HQ-R2,LON-R1,connected
+,HQ-R2,MUM-R1,connected
+,HQ-R2,SEA-R1,connected
+,HQ-R2,SIN-R1,connected
+,HQ-R2,TYO-R1,connected
+,LON-R1,DR-R1,connected
+,LON-R1,DR-R2,connected
+,LON-R1,HQ-R1,connected
+,LON-R1,HQ-R2,connected
+,LON-R1,MUM-R1,connected
+,LON-R1,SEA-R1,connected
+,LON-R1,SIN-R1,connected
+,LON-R1,TYO-R1,connected
+,MUM-R1,DR-R1,connected
+,MUM-R1,DR-R2,connected
+,MUM-R1,HQ-R1,connected
+,MUM-R1,HQ-R2,connected
+,MUM-R1,LON-R1,connected
+,MUM-R1,SEA-R1,connected
+,MUM-R1,SIN-R1,connected
+,MUM-R1,TYO-R1,connected
+,SEA-R1,DR-R1,connected
+,SEA-R1,DR-R2,connected
+,SEA-R1,HQ-R1,connected
+,SEA-R1,HQ-R2,connected
+,SEA-R1,LON-R1,connected
+,SEA-R1,MUM-R1,connected
+,SEA-R1,SIN-R1,connected
+,SEA-R1,TYO-R1,connected
+,SIN-R1,DR-R1,connected
+,SIN-R1,DR-R2,connected
+,SIN-R1,HQ-R1,connected
+,SIN-R1,HQ-R2,connected
+,SIN-R1,LON-R1,connected
+,SIN-R1,MUM-R1,connected
+,SIN-R1,SEA-R1,connected
+,SIN-R1,TYO-R1,connected
+,TYO-R1,DR-R1,connected
+,TYO-R1,DR-R2,connected
+,TYO-R1,HQ-R1,connected
+,TYO-R1,HQ-R2,connected
+,TYO-R1,LON-R1,connected
+,TYO-R1,MUM-R1,connected
+,TYO-R1,SEA-R1,connected
+,TYO-R1,SIN-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R1,DR-R2,connected
+"('HQ-R1', 'HQ-R2')",DR-R1,HQ-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R1,HQ-R2,connected
+"('HQ-R1', 'HQ-R2')",DR-R1,LON-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R1,MUM-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R1,SEA-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R1,SIN-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R1,TYO-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R2,DR-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R2,HQ-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R2,HQ-R2,connected
+"('HQ-R1', 'HQ-R2')",DR-R2,LON-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R2,MUM-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R2,SEA-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R2,SIN-R1,connected
+"('HQ-R1', 'HQ-R2')",DR-R2,TYO-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R1,DR-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R1,DR-R2,connected
+"('HQ-R1', 'HQ-R2')",HQ-R1,HQ-R2,connected
+"('HQ-R1', 'HQ-R2')",HQ-R1,LON-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R1,MUM-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R1,SEA-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R1,SIN-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R1,TYO-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R2,DR-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R2,DR-R2,connected
+"('HQ-R1', 'HQ-R2')",HQ-R2,HQ-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R2,LON-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R2,MUM-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R2,SEA-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R2,SIN-R1,connected
+"('HQ-R1', 'HQ-R2')",HQ-R2,TYO-R1,connected
+"('HQ-R1', 'HQ-R2')",LON-R1,DR-R1,connected
+"('HQ-R1', 'HQ-R2')",LON-R1,DR-R2,connected
+"('HQ-R1', 'HQ-R2')",LON-R1,HQ-R1,connected
+"('HQ-R1', 'HQ-R2')",LON-R1,HQ-R2,connected
+"('HQ-R1', 'HQ-R2')",LON-R1,MUM-R1,connected
+"('HQ-R1', 'HQ-R2')",LON-R1,SEA-R1,connected
+"('HQ-R1', 'HQ-R2')",LON-R1,SIN-R1,connected
+"('HQ-R1', 'HQ-R2')",LON-R1,TYO-R1,connected
+"('HQ-R1', 'HQ-R2')",MUM-R1,DR-R1,connected
+"('HQ-R1', 'HQ-R2')",MUM-R1,DR-R2,connected
+"('HQ-R1', 'HQ-R2')",MUM-R1,HQ-R1,connected
+"('HQ-R1', 'HQ-R2')",MUM-R1,HQ-R2,connected
+"('HQ-R1', 'HQ-R2')",MUM-R1,LON-R1,connected
+"('HQ-R1', 'HQ-R2')",MUM-R1,SEA-R1,connected
+"('HQ-R1', 'HQ-R2')",MUM-R1,SIN-R1,connected
+"('HQ-R1', 'HQ-R2')",MUM-R1,TYO-R1,connected
+"('HQ-R1', 'HQ-R2')",SEA-R1,DR-R1,connected
+"('HQ-R1', 'HQ-R2')",SEA-R1,DR-R2,connected
+"('HQ-R1', 'HQ-R2')",SEA-R1,HQ-R1,connected
+"('HQ-R1', 'HQ-R2')",SEA-R1,HQ-R2,connected
+"('HQ-R1', 'HQ-R2')",SEA-R1,LON-R1,connected
+"('HQ-R1', 'HQ-R2')",SEA-R1,MUM-R1,connected
+"('HQ-R1', 'HQ-R2')",SEA-R1,SIN-R1,connected
+"('HQ-R1', 'HQ-R2')",SEA-R1,TYO-R1,connected
+"('HQ-R1', 'HQ-R2')",SIN-R1,DR-R1,connected
+"('HQ-R1', 'HQ-R2')",SIN-R1,DR-R2,connected
+"('HQ-R1', 'HQ-R2')",SIN-R1,HQ-R1,connected
+"('HQ-R1', 'HQ-R2')",SIN-R1,HQ-R2,connected
+"('HQ-R1', 'HQ-R2')",SIN-R1,LON-R1,connected
+"('HQ-R1', 'HQ-R2')",SIN-R1,MUM-R1,connected
+"('HQ-R1', 'HQ-R2')",SIN-R1,SEA-R1,connected
+"('HQ-R1', 'HQ-R2')",SIN-R1,TYO-R1,connected
+"('HQ-R1', 'HQ-R2')",TYO-R1,DR-R1,connected
+"('HQ-R1', 'HQ-R2')",TYO-R1,DR-R2,connected
+"('HQ-R1', 'HQ-R2')",TYO-R1,HQ-R1,connected
+"('HQ-R1', 'HQ-R2')",TYO-R1,HQ-R2,connected
+"('HQ-R1', 'HQ-R2')",TYO-R1,LON-R1,connected
+"('HQ-R1', 'HQ-R2')",TYO-R1,MUM-R1,connected
+"('HQ-R1', 'HQ-R2')",TYO-R1,SEA-R1,connected
+"('HQ-R1', 'HQ-R2')",TYO-R1,SIN-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R1,DR-R2,connected
+"('HQ-R2', 'MUM-R1')",DR-R1,HQ-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R1,HQ-R2,connected
+"('HQ-R2', 'MUM-R1')",DR-R1,LON-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R1,MUM-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R1,SEA-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R1,SIN-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R1,TYO-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R2,DR-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R2,HQ-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R2,HQ-R2,connected
+"('HQ-R2', 'MUM-R1')",DR-R2,LON-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R2,MUM-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R2,SEA-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R2,SIN-R1,connected
+"('HQ-R2', 'MUM-R1')",DR-R2,TYO-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R1,DR-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R1,DR-R2,connected
+"('HQ-R2', 'MUM-R1')",HQ-R1,HQ-R2,connected
+"('HQ-R2', 'MUM-R1')",HQ-R1,LON-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R1,MUM-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R1,SEA-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R1,SIN-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R1,TYO-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R2,DR-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R2,DR-R2,connected
+"('HQ-R2', 'MUM-R1')",HQ-R2,HQ-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R2,LON-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R2,MUM-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R2,SEA-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R2,SIN-R1,connected
+"('HQ-R2', 'MUM-R1')",HQ-R2,TYO-R1,connected
+"('HQ-R2', 'MUM-R1')",LON-R1,DR-R1,connected
+"('HQ-R2', 'MUM-R1')",LON-R1,DR-R2,connected
+"('HQ-R2', 'MUM-R1')",LON-R1,HQ-R1,connected
+"('HQ-R2', 'MUM-R1')",LON-R1,HQ-R2,connected
+"('HQ-R2', 'MUM-R1')",LON-R1,MUM-R1,connected
+"('HQ-R2', 'MUM-R1')",LON-R1,SEA-R1,connected
+"('HQ-R2', 'MUM-R1')",LON-R1,SIN-R1,connected
+"('HQ-R2', 'MUM-R1')",LON-R1,TYO-R1,connected
+"('HQ-R2', 'MUM-R1')",MUM-R1,DR-R1,connected
+"('HQ-R2', 'MUM-R1')",MUM-R1,DR-R2,connected
+"('HQ-R2', 'MUM-R1')",MUM-R1,HQ-R1,connected
+"('HQ-R2', 'MUM-R1')",MUM-R1,HQ-R2,connected
+"('HQ-R2', 'MUM-R1')",MUM-R1,LON-R1,connected
+"('HQ-R2', 'MUM-R1')",MUM-R1,SEA-R1,connected
+"('HQ-R2', 'MUM-R1')",MUM-R1,SIN-R1,connected
+"('HQ-R2', 'MUM-R1')",MUM-R1,TYO-R1,connected
+"('HQ-R2', 'MUM-R1')",SEA-R1,DR-R1,connected
+"('HQ-R2', 'MUM-R1')",SEA-R1,DR-R2,connected
+"('HQ-R2', 'MUM-R1')",SEA-R1,HQ-R1,connected
+"('HQ-R2', 'MUM-R1')",SEA-R1,HQ-R2,connected
+"('HQ-R2', 'MUM-R1')",SEA-R1,LON-R1,connected
+"('HQ-R2', 'MUM-R1')",SEA-R1,MUM-R1,connected
+"('HQ-R2', 'MUM-R1')",SEA-R1,SIN-R1,connected
+"('HQ-R2', 'MUM-R1')",SEA-R1,TYO-R1,connected
+"('HQ-R2', 'MUM-R1')",SIN-R1,DR-R1,connected
+"('HQ-R2', 'MUM-R1')",SIN-R1,DR-R2,connected
+"('HQ-R2', 'MUM-R1')",SIN-R1,HQ-R1,connected
+"('HQ-R2', 'MUM-R1')",SIN-R1,HQ-R2,connected
+"('HQ-R2', 'MUM-R1')",SIN-R1,LON-R1,connected
+"('HQ-R2', 'MUM-R1')",SIN-R1,MUM-R1,connected
+"('HQ-R2', 'MUM-R1')",SIN-R1,SEA-R1,connected
+"('HQ-R2', 'MUM-R1')",SIN-R1,TYO-R1,connected
+"('HQ-R2', 'MUM-R1')",TYO-R1,DR-R1,connected
+"('HQ-R2', 'MUM-R1')",TYO-R1,DR-R2,connected
+"('HQ-R2', 'MUM-R1')",TYO-R1,HQ-R1,connected
+"('HQ-R2', 'MUM-R1')",TYO-R1,HQ-R2,connected
+"('HQ-R2', 'MUM-R1')",TYO-R1,LON-R1,connected
+"('HQ-R2', 'MUM-R1')",TYO-R1,MUM-R1,connected
+"('HQ-R2', 'MUM-R1')",TYO-R1,SEA-R1,connected
+"('HQ-R2', 'MUM-R1')",TYO-R1,SIN-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R1,DR-R2,connected
+"('MUM-R1', 'LON-R1')",DR-R1,HQ-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R1,HQ-R2,connected
+"('MUM-R1', 'LON-R1')",DR-R1,LON-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R1,MUM-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R1,SEA-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R1,SIN-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R1,TYO-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R2,DR-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R2,HQ-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R2,HQ-R2,connected
+"('MUM-R1', 'LON-R1')",DR-R2,LON-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R2,MUM-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R2,SEA-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R2,SIN-R1,connected
+"('MUM-R1', 'LON-R1')",DR-R2,TYO-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R1,DR-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R1,DR-R2,connected
+"('MUM-R1', 'LON-R1')",HQ-R1,HQ-R2,connected
+"('MUM-R1', 'LON-R1')",HQ-R1,LON-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R1,MUM-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R1,SEA-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R1,SIN-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R1,TYO-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R2,DR-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R2,DR-R2,connected
+"('MUM-R1', 'LON-R1')",HQ-R2,HQ-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R2,LON-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R2,MUM-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R2,SEA-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R2,SIN-R1,connected
+"('MUM-R1', 'LON-R1')",HQ-R2,TYO-R1,connected
+"('MUM-R1', 'LON-R1')",LON-R1,DR-R1,connected
+"('MUM-R1', 'LON-R1')",LON-R1,DR-R2,connected
+"('MUM-R1', 'LON-R1')",LON-R1,HQ-R1,connected
+"('MUM-R1', 'LON-R1')",LON-R1,HQ-R2,connected
+"('MUM-R1', 'LON-R1')",LON-R1,MUM-R1,connected
+"('MUM-R1', 'LON-R1')",LON-R1,SEA-R1,connected
+"('MUM-R1', 'LON-R1')",LON-R1,SIN-R1,connected
+"('MUM-R1', 'LON-R1')",LON-R1,TYO-R1,connected
+"('MUM-R1', 'LON-R1')",MUM-R1,DR-R1,connected
+"('MUM-R1', 'LON-R1')",MUM-R1,DR-R2,connected
+"('MUM-R1', 'LON-R1')",MUM-R1,HQ-R1,connected
+"('MUM-R1', 'LON-R1')",MUM-R1,HQ-R2,connected
+"('MUM-R1', 'LON-R1')",MUM-R1,LON-R1,connected
+"('MUM-R1', 'LON-R1')",MUM-R1,SEA-R1,connected
+"('MUM-R1', 'LON-R1')",MUM-R1,SIN-R1,connected
+"('MUM-R1', 'LON-R1')",MUM-R1,TYO-R1,connected
+"('MUM-R1', 'LON-R1')",SEA-R1,DR-R1,connected
+"('MUM-R1', 'LON-R1')",SEA-R1,DR-R2,connected
+"('MUM-R1', 'LON-R1')",SEA-R1,HQ-R1,connected
+"('MUM-R1', 'LON-R1')",SEA-R1,HQ-R2,connected
+"('MUM-R1', 'LON-R1')",SEA-R1,LON-R1,connected
+"('MUM-R1', 'LON-R1')",SEA-R1,MUM-R1,connected
+"('MUM-R1', 'LON-R1')",SEA-R1,SIN-R1,connected
+"('MUM-R1', 'LON-R1')",SEA-R1,TYO-R1,connected
+"('MUM-R1', 'LON-R1')",SIN-R1,DR-R1,connected
+"('MUM-R1', 'LON-R1')",SIN-R1,DR-R2,connected
+"('MUM-R1', 'LON-R1')",SIN-R1,HQ-R1,connected
+"('MUM-R1', 'LON-R1')",SIN-R1,HQ-R2,connected
+"('MUM-R1', 'LON-R1')",SIN-R1,LON-R1,connected
+"('MUM-R1', 'LON-R1')",SIN-R1,MUM-R1,connected
+"('MUM-R1', 'LON-R1')",SIN-R1,SEA-R1,connected
+"('MUM-R1', 'LON-R1')",SIN-R1,TYO-R1,connected
+"('MUM-R1', 'LON-R1')",TYO-R1,DR-R1,connected
+"('MUM-R1', 'LON-R1')",TYO-R1,DR-R2,connected
+"('MUM-R1', 'LON-R1')",TYO-R1,HQ-R1,connected
+"('MUM-R1', 'LON-R1')",TYO-R1,HQ-R2,connected
+"('MUM-R1', 'LON-R1')",TYO-R1,LON-R1,connected
+"('MUM-R1', 'LON-R1')",TYO-R1,MUM-R1,connected
+"('MUM-R1', 'LON-R1')",TYO-R1,SEA-R1,connected
+"('MUM-R1', 'LON-R1')",TYO-R1,SIN-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R1,DR-R2,connected
+"('LON-R1', 'SEA-R1')",DR-R1,HQ-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R1,HQ-R2,connected
+"('LON-R1', 'SEA-R1')",DR-R1,LON-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R1,MUM-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R1,SEA-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R1,SIN-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R1,TYO-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R2,DR-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R2,HQ-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R2,HQ-R2,connected
+"('LON-R1', 'SEA-R1')",DR-R2,LON-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R2,MUM-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R2,SEA-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R2,SIN-R1,connected
+"('LON-R1', 'SEA-R1')",DR-R2,TYO-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R1,DR-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R1,DR-R2,connected
+"('LON-R1', 'SEA-R1')",HQ-R1,HQ-R2,connected
+"('LON-R1', 'SEA-R1')",HQ-R1,LON-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R1,MUM-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R1,SEA-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R1,SIN-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R1,TYO-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R2,DR-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R2,DR-R2,connected
+"('LON-R1', 'SEA-R1')",HQ-R2,HQ-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R2,LON-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R2,MUM-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R2,SEA-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R2,SIN-R1,connected
+"('LON-R1', 'SEA-R1')",HQ-R2,TYO-R1,connected
+"('LON-R1', 'SEA-R1')",LON-R1,DR-R1,connected
+"('LON-R1', 'SEA-R1')",LON-R1,DR-R2,connected
+"('LON-R1', 'SEA-R1')",LON-R1,HQ-R1,connected
+"('LON-R1', 'SEA-R1')",LON-R1,HQ-R2,connected
+"('LON-R1', 'SEA-R1')",LON-R1,MUM-R1,connected
+"('LON-R1', 'SEA-R1')",LON-R1,SEA-R1,connected
+"('LON-R1', 'SEA-R1')",LON-R1,SIN-R1,connected
+"('LON-R1', 'SEA-R1')",LON-R1,TYO-R1,connected
+"('LON-R1', 'SEA-R1')",MUM-R1,DR-R1,connected
+"('LON-R1', 'SEA-R1')",MUM-R1,DR-R2,connected
+"('LON-R1', 'SEA-R1')",MUM-R1,HQ-R1,connected
+"('LON-R1', 'SEA-R1')",MUM-R1,HQ-R2,connected
+"('LON-R1', 'SEA-R1')",MUM-R1,LON-R1,connected
+"('LON-R1', 'SEA-R1')",MUM-R1,SEA-R1,connected
+"('LON-R1', 'SEA-R1')",MUM-R1,SIN-R1,connected
+"('LON-R1', 'SEA-R1')",MUM-R1,TYO-R1,connected
+"('LON-R1', 'SEA-R1')",SEA-R1,DR-R1,connected
+"('LON-R1', 'SEA-R1')",SEA-R1,DR-R2,connected
+"('LON-R1', 'SEA-R1')",SEA-R1,HQ-R1,connected
+"('LON-R1', 'SEA-R1')",SEA-R1,HQ-R2,connected
+"('LON-R1', 'SEA-R1')",SEA-R1,LON-R1,connected
+"('LON-R1', 'SEA-R1')",SEA-R1,MUM-R1,connected
+"('LON-R1', 'SEA-R1')",SEA-R1,SIN-R1,connected
+"('LON-R1', 'SEA-R1')",SEA-R1,TYO-R1,connected
+"('LON-R1', 'SEA-R1')",SIN-R1,DR-R1,connected
+"('LON-R1', 'SEA-R1')",SIN-R1,DR-R2,connected
+"('LON-R1', 'SEA-R1')",SIN-R1,HQ-R1,connected
+"('LON-R1', 'SEA-R1')",SIN-R1,HQ-R2,connected
+"('LON-R1', 'SEA-R1')",SIN-R1,LON-R1,connected
+"('LON-R1', 'SEA-R1')",SIN-R1,MUM-R1,connected
+"('LON-R1', 'SEA-R1')",SIN-R1,SEA-R1,connected
+"('LON-R1', 'SEA-R1')",SIN-R1,TYO-R1,connected
+"('LON-R1', 'SEA-R1')",TYO-R1,DR-R1,connected
+"('LON-R1', 'SEA-R1')",TYO-R1,DR-R2,connected
+"('LON-R1', 'SEA-R1')",TYO-R1,HQ-R1,connected
+"('LON-R1', 'SEA-R1')",TYO-R1,HQ-R2,connected
+"('LON-R1', 'SEA-R1')",TYO-R1,LON-R1,connected
+"('LON-R1', 'SEA-R1')",TYO-R1,MUM-R1,connected
+"('LON-R1', 'SEA-R1')",TYO-R1,SEA-R1,connected
+"('LON-R1', 'SEA-R1')",TYO-R1,SIN-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R1,DR-R2,connected
+"('SEA-R1', 'DR-R1')",DR-R1,HQ-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R1,HQ-R2,connected
+"('SEA-R1', 'DR-R1')",DR-R1,LON-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R1,MUM-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R1,SEA-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R1,SIN-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R1,TYO-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R2,DR-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R2,HQ-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R2,HQ-R2,connected
+"('SEA-R1', 'DR-R1')",DR-R2,LON-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R2,MUM-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R2,SEA-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R2,SIN-R1,connected
+"('SEA-R1', 'DR-R1')",DR-R2,TYO-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R1,DR-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R1,DR-R2,connected
+"('SEA-R1', 'DR-R1')",HQ-R1,HQ-R2,connected
+"('SEA-R1', 'DR-R1')",HQ-R1,LON-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R1,MUM-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R1,SEA-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R1,SIN-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R1,TYO-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R2,DR-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R2,DR-R2,connected
+"('SEA-R1', 'DR-R1')",HQ-R2,HQ-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R2,LON-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R2,MUM-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R2,SEA-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R2,SIN-R1,connected
+"('SEA-R1', 'DR-R1')",HQ-R2,TYO-R1,connected
+"('SEA-R1', 'DR-R1')",LON-R1,DR-R1,connected
+"('SEA-R1', 'DR-R1')",LON-R1,DR-R2,connected
+"('SEA-R1', 'DR-R1')",LON-R1,HQ-R1,connected
+"('SEA-R1', 'DR-R1')",LON-R1,HQ-R2,connected
+"('SEA-R1', 'DR-R1')",LON-R1,MUM-R1,connected
+"('SEA-R1', 'DR-R1')",LON-R1,SEA-R1,connected
+"('SEA-R1', 'DR-R1')",LON-R1,SIN-R1,connected
+"('SEA-R1', 'DR-R1')",LON-R1,TYO-R1,connected
+"('SEA-R1', 'DR-R1')",MUM-R1,DR-R1,connected
+"('SEA-R1', 'DR-R1')",MUM-R1,DR-R2,connected
+"('SEA-R1', 'DR-R1')",MUM-R1,HQ-R1,connected
+"('SEA-R1', 'DR-R1')",MUM-R1,HQ-R2,connected
+"('SEA-R1', 'DR-R1')",MUM-R1,LON-R1,connected
+"('SEA-R1', 'DR-R1')",MUM-R1,SEA-R1,connected
+"('SEA-R1', 'DR-R1')",MUM-R1,SIN-R1,connected
+"('SEA-R1', 'DR-R1')",MUM-R1,TYO-R1,connected
+"('SEA-R1', 'DR-R1')",SEA-R1,DR-R1,connected
+"('SEA-R1', 'DR-R1')",SEA-R1,DR-R2,connected
+"('SEA-R1', 'DR-R1')",SEA-R1,HQ-R1,connected
+"('SEA-R1', 'DR-R1')",SEA-R1,HQ-R2,connected
+"('SEA-R1', 'DR-R1')",SEA-R1,LON-R1,connected
+"('SEA-R1', 'DR-R1')",SEA-R1,MUM-R1,connected
+"('SEA-R1', 'DR-R1')",SEA-R1,SIN-R1,connected
+"('SEA-R1', 'DR-R1')",SEA-R1,TYO-R1,connected
+"('SEA-R1', 'DR-R1')",SIN-R1,DR-R1,connected
+"('SEA-R1', 'DR-R1')",SIN-R1,DR-R2,connected
+"('SEA-R1', 'DR-R1')",SIN-R1,HQ-R1,connected
+"('SEA-R1', 'DR-R1')",SIN-R1,HQ-R2,connected
+"('SEA-R1', 'DR-R1')",SIN-R1,LON-R1,connected
+"('SEA-R1', 'DR-R1')",SIN-R1,MUM-R1,connected
+"('SEA-R1', 'DR-R1')",SIN-R1,SEA-R1,connected
+"('SEA-R1', 'DR-R1')",SIN-R1,TYO-R1,connected
+"('SEA-R1', 'DR-R1')",TYO-R1,DR-R1,connected
+"('SEA-R1', 'DR-R1')",TYO-R1,DR-R2,connected
+"('SEA-R1', 'DR-R1')",TYO-R1,HQ-R1,connected
+"('SEA-R1', 'DR-R1')",TYO-R1,HQ-R2,connected
+"('SEA-R1', 'DR-R1')",TYO-R1,LON-R1,connected
+"('SEA-R1', 'DR-R1')",TYO-R1,MUM-R1,connected
+"('SEA-R1', 'DR-R1')",TYO-R1,SEA-R1,connected
+"('SEA-R1', 'DR-R1')",TYO-R1,SIN-R1,connected
+"('DR-R1', 'DR-R2')",DR-R1,DR-R2,connected
+"('DR-R1', 'DR-R2')",DR-R1,HQ-R1,connected
+"('DR-R1', 'DR-R2')",DR-R1,HQ-R2,connected
+"('DR-R1', 'DR-R2')",DR-R1,LON-R1,connected
+"('DR-R1', 'DR-R2')",DR-R1,MUM-R1,connected
+"('DR-R1', 'DR-R2')",DR-R1,SEA-R1,connected
+"('DR-R1', 'DR-R2')",DR-R1,SIN-R1,connected
+"('DR-R1', 'DR-R2')",DR-R1,TYO-R1,connected
+"('DR-R1', 'DR-R2')",DR-R2,DR-R1,connected
+"('DR-R1', 'DR-R2')",DR-R2,HQ-R1,connected
+"('DR-R1', 'DR-R2')",DR-R2,HQ-R2,connected
+"('DR-R1', 'DR-R2')",DR-R2,LON-R1,connected
+"('DR-R1', 'DR-R2')",DR-R2,MUM-R1,connected
+"('DR-R1', 'DR-R2')",DR-R2,SEA-R1,connected
+"('DR-R1', 'DR-R2')",DR-R2,SIN-R1,connected
+"('DR-R1', 'DR-R2')",DR-R2,TYO-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R1,DR-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R1,DR-R2,connected
+"('DR-R1', 'DR-R2')",HQ-R1,HQ-R2,connected
+"('DR-R1', 'DR-R2')",HQ-R1,LON-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R1,MUM-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R1,SEA-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R1,SIN-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R1,TYO-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R2,DR-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R2,DR-R2,connected
+"('DR-R1', 'DR-R2')",HQ-R2,HQ-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R2,LON-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R2,MUM-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R2,SEA-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R2,SIN-R1,connected
+"('DR-R1', 'DR-R2')",HQ-R2,TYO-R1,connected
+"('DR-R1', 'DR-R2')",LON-R1,DR-R1,connected
+"('DR-R1', 'DR-R2')",LON-R1,DR-R2,connected
+"('DR-R1', 'DR-R2')",LON-R1,HQ-R1,connected
+"('DR-R1', 'DR-R2')",LON-R1,HQ-R2,connected
+"('DR-R1', 'DR-R2')",LON-R1,MUM-R1,connected
+"('DR-R1', 'DR-R2')",LON-R1,SEA-R1,connected
+"('DR-R1', 'DR-R2')",LON-R1,SIN-R1,connected
+"('DR-R1', 'DR-R2')",LON-R1,TYO-R1,connected
+"('DR-R1', 'DR-R2')",MUM-R1,DR-R1,connected
+"('DR-R1', 'DR-R2')",MUM-R1,DR-R2,connected
+"('DR-R1', 'DR-R2')",MUM-R1,HQ-R1,connected
+"('DR-R1', 'DR-R2')",MUM-R1,HQ-R2,connected
+"('DR-R1', 'DR-R2')",MUM-R1,LON-R1,connected
+"('DR-R1', 'DR-R2')",MUM-R1,SEA-R1,connected
+"('DR-R1', 'DR-R2')",MUM-R1,SIN-R1,connected
+"('DR-R1', 'DR-R2')",MUM-R1,TYO-R1,connected
+"('DR-R1', 'DR-R2')",SEA-R1,DR-R1,connected
+"('DR-R1', 'DR-R2')",SEA-R1,DR-R2,connected
+"('DR-R1', 'DR-R2')",SEA-R1,HQ-R1,connected
+"('DR-R1', 'DR-R2')",SEA-R1,HQ-R2,connected
+"('DR-R1', 'DR-R2')",SEA-R1,LON-R1,connected
+"('DR-R1', 'DR-R2')",SEA-R1,MUM-R1,connected
+"('DR-R1', 'DR-R2')",SEA-R1,SIN-R1,connected
+"('DR-R1', 'DR-R2')",SEA-R1,TYO-R1,connected
+"('DR-R1', 'DR-R2')",SIN-R1,DR-R1,connected
+"('DR-R1', 'DR-R2')",SIN-R1,DR-R2,connected
+"('DR-R1', 'DR-R2')",SIN-R1,HQ-R1,connected
+"('DR-R1', 'DR-R2')",SIN-R1,HQ-R2,connected
+"('DR-R1', 'DR-R2')",SIN-R1,LON-R1,connected
+"('DR-R1', 'DR-R2')",SIN-R1,MUM-R1,connected
+"('DR-R1', 'DR-R2')",SIN-R1,SEA-R1,connected
+"('DR-R1', 'DR-R2')",SIN-R1,TYO-R1,connected
+"('DR-R1', 'DR-R2')",TYO-R1,DR-R1,connected
+"('DR-R1', 'DR-R2')",TYO-R1,DR-R2,connected
+"('DR-R1', 'DR-R2')",TYO-R1,HQ-R1,connected
+"('DR-R1', 'DR-R2')",TYO-R1,HQ-R2,connected
+"('DR-R1', 'DR-R2')",TYO-R1,LON-R1,connected
+"('DR-R1', 'DR-R2')",TYO-R1,MUM-R1,connected
+"('DR-R1', 'DR-R2')",TYO-R1,SEA-R1,connected
+"('DR-R1', 'DR-R2')",TYO-R1,SIN-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R1,DR-R2,connected
+"('DR-R2', 'SIN-R1')",DR-R1,HQ-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R1,HQ-R2,connected
+"('DR-R2', 'SIN-R1')",DR-R1,LON-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R1,MUM-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R1,SEA-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R1,SIN-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R1,TYO-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R2,DR-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R2,HQ-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R2,HQ-R2,connected
+"('DR-R2', 'SIN-R1')",DR-R2,LON-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R2,MUM-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R2,SEA-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R2,SIN-R1,connected
+"('DR-R2', 'SIN-R1')",DR-R2,TYO-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R1,DR-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R1,DR-R2,connected
+"('DR-R2', 'SIN-R1')",HQ-R1,HQ-R2,connected
+"('DR-R2', 'SIN-R1')",HQ-R1,LON-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R1,MUM-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R1,SEA-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R1,SIN-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R1,TYO-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R2,DR-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R2,DR-R2,connected
+"('DR-R2', 'SIN-R1')",HQ-R2,HQ-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R2,LON-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R2,MUM-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R2,SEA-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R2,SIN-R1,connected
+"('DR-R2', 'SIN-R1')",HQ-R2,TYO-R1,connected
+"('DR-R2', 'SIN-R1')",LON-R1,DR-R1,connected
+"('DR-R2', 'SIN-R1')",LON-R1,DR-R2,connected
+"('DR-R2', 'SIN-R1')",LON-R1,HQ-R1,connected
+"('DR-R2', 'SIN-R1')",LON-R1,HQ-R2,connected
+"('DR-R2', 'SIN-R1')",LON-R1,MUM-R1,connected
+"('DR-R2', 'SIN-R1')",LON-R1,SEA-R1,connected
+"('DR-R2', 'SIN-R1')",LON-R1,SIN-R1,connected
+"('DR-R2', 'SIN-R1')",LON-R1,TYO-R1,connected
+"('DR-R2', 'SIN-R1')",MUM-R1,DR-R1,connected
+"('DR-R2', 'SIN-R1')",MUM-R1,DR-R2,connected
+"('DR-R2', 'SIN-R1')",MUM-R1,HQ-R1,connected
+"('DR-R2', 'SIN-R1')",MUM-R1,HQ-R2,connected
+"('DR-R2', 'SIN-R1')",MUM-R1,LON-R1,connected
+"('DR-R2', 'SIN-R1')",MUM-R1,SEA-R1,connected
+"('DR-R2', 'SIN-R1')",MUM-R1,SIN-R1,connected
+"('DR-R2', 'SIN-R1')",MUM-R1,TYO-R1,connected
+"('DR-R2', 'SIN-R1')",SEA-R1,DR-R1,connected
+"('DR-R2', 'SIN-R1')",SEA-R1,DR-R2,connected
+"('DR-R2', 'SIN-R1')",SEA-R1,HQ-R1,connected
+"('DR-R2', 'SIN-R1')",SEA-R1,HQ-R2,connected
+"('DR-R2', 'SIN-R1')",SEA-R1,LON-R1,connected
+"('DR-R2', 'SIN-R1')",SEA-R1,MUM-R1,connected
+"('DR-R2', 'SIN-R1')",SEA-R1,SIN-R1,connected
+"('DR-R2', 'SIN-R1')",SEA-R1,TYO-R1,connected
+"('DR-R2', 'SIN-R1')",SIN-R1,DR-R1,connected
+"('DR-R2', 'SIN-R1')",SIN-R1,DR-R2,connected
+"('DR-R2', 'SIN-R1')",SIN-R1,HQ-R1,connected
+"('DR-R2', 'SIN-R1')",SIN-R1,HQ-R2,connected
+"('DR-R2', 'SIN-R1')",SIN-R1,LON-R1,connected
+"('DR-R2', 'SIN-R1')",SIN-R1,MUM-R1,connected
+"('DR-R2', 'SIN-R1')",SIN-R1,SEA-R1,connected
+"('DR-R2', 'SIN-R1')",SIN-R1,TYO-R1,connected
+"('DR-R2', 'SIN-R1')",TYO-R1,DR-R1,connected
+"('DR-R2', 'SIN-R1')",TYO-R1,DR-R2,connected
+"('DR-R2', 'SIN-R1')",TYO-R1,HQ-R1,connected
+"('DR-R2', 'SIN-R1')",TYO-R1,HQ-R2,connected
+"('DR-R2', 'SIN-R1')",TYO-R1,LON-R1,connected
+"('DR-R2', 'SIN-R1')",TYO-R1,MUM-R1,connected
+"('DR-R2', 'SIN-R1')",TYO-R1,SEA-R1,connected
+"('DR-R2', 'SIN-R1')",TYO-R1,SIN-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R1,DR-R2,connected
+"('SIN-R1', 'TYO-R1')",DR-R1,HQ-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R1,HQ-R2,connected
+"('SIN-R1', 'TYO-R1')",DR-R1,LON-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R1,MUM-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R1,SEA-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R1,SIN-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R1,TYO-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R2,DR-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R2,HQ-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R2,HQ-R2,connected
+"('SIN-R1', 'TYO-R1')",DR-R2,LON-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R2,MUM-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R2,SEA-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R2,SIN-R1,connected
+"('SIN-R1', 'TYO-R1')",DR-R2,TYO-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R1,DR-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R1,DR-R2,connected
+"('SIN-R1', 'TYO-R1')",HQ-R1,HQ-R2,connected
+"('SIN-R1', 'TYO-R1')",HQ-R1,LON-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R1,MUM-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R1,SEA-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R1,SIN-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R1,TYO-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R2,DR-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R2,DR-R2,connected
+"('SIN-R1', 'TYO-R1')",HQ-R2,HQ-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R2,LON-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R2,MUM-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R2,SEA-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R2,SIN-R1,connected
+"('SIN-R1', 'TYO-R1')",HQ-R2,TYO-R1,connected
+"('SIN-R1', 'TYO-R1')",LON-R1,DR-R1,connected
+"('SIN-R1', 'TYO-R1')",LON-R1,DR-R2,connected
+"('SIN-R1', 'TYO-R1')",LON-R1,HQ-R1,connected
+"('SIN-R1', 'TYO-R1')",LON-R1,HQ-R2,connected
+"('SIN-R1', 'TYO-R1')",LON-R1,MUM-R1,connected
+"('SIN-R1', 'TYO-R1')",LON-R1,SEA-R1,connected
+"('SIN-R1', 'TYO-R1')",LON-R1,SIN-R1,connected
+"('SIN-R1', 'TYO-R1')",LON-R1,TYO-R1,connected
+"('SIN-R1', 'TYO-R1')",MUM-R1,DR-R1,connected
+"('SIN-R1', 'TYO-R1')",MUM-R1,DR-R2,connected
+"('SIN-R1', 'TYO-R1')",MUM-R1,HQ-R1,connected
+"('SIN-R1', 'TYO-R1')",MUM-R1,HQ-R2,connected
+"('SIN-R1', 'TYO-R1')",MUM-R1,LON-R1,connected
+"('SIN-R1', 'TYO-R1')",MUM-R1,SEA-R1,connected
+"('SIN-R1', 'TYO-R1')",MUM-R1,SIN-R1,connected
+"('SIN-R1', 'TYO-R1')",MUM-R1,TYO-R1,connected
+"('SIN-R1', 'TYO-R1')",SEA-R1,DR-R1,connected
+"('SIN-R1', 'TYO-R1')",SEA-R1,DR-R2,connected
+"('SIN-R1', 'TYO-R1')",SEA-R1,HQ-R1,connected
+"('SIN-R1', 'TYO-R1')",SEA-R1,HQ-R2,connected
+"('SIN-R1', 'TYO-R1')",SEA-R1,LON-R1,connected
+"('SIN-R1', 'TYO-R1')",SEA-R1,MUM-R1,connected
+"('SIN-R1', 'TYO-R1')",SEA-R1,SIN-R1,connected
+"('SIN-R1', 'TYO-R1')",SEA-R1,TYO-R1,connected
+"('SIN-R1', 'TYO-R1')",SIN-R1,DR-R1,connected
+"('SIN-R1', 'TYO-R1')",SIN-R1,DR-R2,connected
+"('SIN-R1', 'TYO-R1')",SIN-R1,HQ-R1,connected
+"('SIN-R1', 'TYO-R1')",SIN-R1,HQ-R2,connected
+"('SIN-R1', 'TYO-R1')",SIN-R1,LON-R1,connected
+"('SIN-R1', 'TYO-R1')",SIN-R1,MUM-R1,connected
+"('SIN-R1', 'TYO-R1')",SIN-R1,SEA-R1,connected
+"('SIN-R1', 'TYO-R1')",SIN-R1,TYO-R1,connected
+"('SIN-R1', 'TYO-R1')",TYO-R1,DR-R1,connected
+"('SIN-R1', 'TYO-R1')",TYO-R1,DR-R2,connected
+"('SIN-R1', 'TYO-R1')",TYO-R1,HQ-R1,connected
+"('SIN-R1', 'TYO-R1')",TYO-R1,HQ-R2,connected
+"('SIN-R1', 'TYO-R1')",TYO-R1,LON-R1,connected
+"('SIN-R1', 'TYO-R1')",TYO-R1,MUM-R1,connected
+"('SIN-R1', 'TYO-R1')",TYO-R1,SEA-R1,connected
+"('SIN-R1', 'TYO-R1')",TYO-R1,SIN-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R1,DR-R2,connected
+"('TYO-R1', 'HQ-R1')",DR-R1,HQ-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R1,HQ-R2,connected
+"('TYO-R1', 'HQ-R1')",DR-R1,LON-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R1,MUM-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R1,SEA-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R1,SIN-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R1,TYO-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R2,DR-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R2,HQ-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R2,HQ-R2,connected
+"('TYO-R1', 'HQ-R1')",DR-R2,LON-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R2,MUM-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R2,SEA-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R2,SIN-R1,connected
+"('TYO-R1', 'HQ-R1')",DR-R2,TYO-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R1,DR-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R1,DR-R2,connected
+"('TYO-R1', 'HQ-R1')",HQ-R1,HQ-R2,connected
+"('TYO-R1', 'HQ-R1')",HQ-R1,LON-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R1,MUM-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R1,SEA-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R1,SIN-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R1,TYO-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R2,DR-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R2,DR-R2,connected
+"('TYO-R1', 'HQ-R1')",HQ-R2,HQ-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R2,LON-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R2,MUM-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R2,SEA-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R2,SIN-R1,connected
+"('TYO-R1', 'HQ-R1')",HQ-R2,TYO-R1,connected
+"('TYO-R1', 'HQ-R1')",LON-R1,DR-R1,connected
+"('TYO-R1', 'HQ-R1')",LON-R1,DR-R2,connected
+"('TYO-R1', 'HQ-R1')",LON-R1,HQ-R1,connected
+"('TYO-R1', 'HQ-R1')",LON-R1,HQ-R2,connected
+"('TYO-R1', 'HQ-R1')",LON-R1,MUM-R1,connected
+"('TYO-R1', 'HQ-R1')",LON-R1,SEA-R1,connected
+"('TYO-R1', 'HQ-R1')",LON-R1,SIN-R1,connected
+"('TYO-R1', 'HQ-R1')",LON-R1,TYO-R1,connected
+"('TYO-R1', 'HQ-R1')",MUM-R1,DR-R1,connected
+"('TYO-R1', 'HQ-R1')",MUM-R1,DR-R2,connected
+"('TYO-R1', 'HQ-R1')",MUM-R1,HQ-R1,connected
+"('TYO-R1', 'HQ-R1')",MUM-R1,HQ-R2,connected
+"('TYO-R1', 'HQ-R1')",MUM-R1,LON-R1,connected
+"('TYO-R1', 'HQ-R1')",MUM-R1,SEA-R1,connected
+"('TYO-R1', 'HQ-R1')",MUM-R1,SIN-R1,connected
+"('TYO-R1', 'HQ-R1')",MUM-R1,TYO-R1,connected
+"('TYO-R1', 'HQ-R1')",SEA-R1,DR-R1,connected
+"('TYO-R1', 'HQ-R1')",SEA-R1,DR-R2,connected
+"('TYO-R1', 'HQ-R1')",SEA-R1,HQ-R1,connected
+"('TYO-R1', 'HQ-R1')",SEA-R1,HQ-R2,connected
+"('TYO-R1', 'HQ-R1')",SEA-R1,LON-R1,connected
+"('TYO-R1', 'HQ-R1')",SEA-R1,MUM-R1,connected
+"('TYO-R1', 'HQ-R1')",SEA-R1,SIN-R1,connected
+"('TYO-R1', 'HQ-R1')",SEA-R1,TYO-R1,connected
+"('TYO-R1', 'HQ-R1')",SIN-R1,DR-R1,connected
+"('TYO-R1', 'HQ-R1')",SIN-R1,DR-R2,connected
+"('TYO-R1', 'HQ-R1')",SIN-R1,HQ-R1,connected
+"('TYO-R1', 'HQ-R1')",SIN-R1,HQ-R2,connected
+"('TYO-R1', 'HQ-R1')",SIN-R1,LON-R1,connected
+"('TYO-R1', 'HQ-R1')",SIN-R1,MUM-R1,connected
+"('TYO-R1', 'HQ-R1')",SIN-R1,SEA-R1,connected
+"('TYO-R1', 'HQ-R1')",SIN-R1,TYO-R1,connected
+"('TYO-R1', 'HQ-R1')",TYO-R1,DR-R1,connected
+"('TYO-R1', 'HQ-R1')",TYO-R1,DR-R2,connected
+"('TYO-R1', 'HQ-R1')",TYO-R1,HQ-R1,connected
+"('TYO-R1', 'HQ-R1')",TYO-R1,HQ-R2,connected
+"('TYO-R1', 'HQ-R1')",TYO-R1,LON-R1,connected
+"('TYO-R1', 'HQ-R1')",TYO-R1,MUM-R1,connected
+"('TYO-R1', 'HQ-R1')",TYO-R1,SEA-R1,connected
+"('TYO-R1', 'HQ-R1')",TYO-R1,SIN-R1,connected

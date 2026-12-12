@@ -1,0 +1,4 @@
+*.pkt binary
+*.csv text eol=crlf
+*.cfg text eol=lf
+*.py text eol=lf

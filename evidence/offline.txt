@@ -1,0 +1,11 @@
+250 unique cable endpoints; 89 unique assigned static IPv4 addresses
+91 host VLAN/gateway checks and 84 DHCP allocation checks passed
+630 inbound ACL destination decisions passed
+720 ordered WAN graph paths passed. Nine router removals leave surviving ring nodes connected. Five branch router losses each isolate one LAN.
+Offline checks only. See evidence/ for the separate Packet Tracer run.
+Saved state matches 125 cables, 84 DHCP server and DNS assignments, 49 DNS records and selected controls on 24 devices.
+Detected links.csv HQ-SW1,Fa0/2, -> HQ-SW1,Fa0/1,
+Detected configs/MUM-R1.cfg deny ip any 10.0.30.0 -> deny ip any 10.0.40.0
+Detected configs/HQ-R1.cfg 10.250.0.1 255 -> 10.250.0.9 255
+Detected evidence/clients.csv 10.1.40.10 -> 10.7.40.10
+Detected evidence/running/HQ-SW1.txt channel-group 1 mode active -> channel-group 1 mode on

@@ -1,0 +1,17 @@
+name: Network regression
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python design.py
+      - run: python verify.py
+      - run: python faults.py
+      - run: git diff --exit-code -- configs hosts.csv links.csv paths.csv
+      - run: node test.cjs

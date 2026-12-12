@@ -1,0 +1,15 @@
+source,destination,expected,baseline_converged,hq_r1_removed_first,hq_r1_removed_repeat
+HQ-IT-1,DR-SRV1,Successful,Successful,Failed,Successful
+MUM-IT-1,HQ-SRV1,Successful,Successful,Failed,Successful
+LON-IT-1,TYO-SRV1,Successful,Successful,Failed,Successful
+SIN-IT-2,LON-SRV1,Successful,Successful,Successful,Successful
+SEA-IT-2,MUM-SRV1,Successful,Successful,Successful,Successful
+TYO-IT-2,SIN-SRV1,Successful,Successful,Successful,Successful
+DR-IT-2,SEA-SRV1,Successful,Successful,Successful,Successful
+HQ-HR-1,HQ-FIN-1,Failed,Failed,,Failed
+HQ-HR-1,HQ-SRV1,Successful,Successful,,Successful
+HQ-FIN-1,HQ-HR-1,Failed,Failed,,Failed
+HQ-FIN-1,HQ-SRV1,Successful,Successful,,Successful
+MUM-HR-1,HQ-IT-1,Failed,Failed,,Failed
+MUM-HR-1,HQ-SRV1,Successful,Successful,,Successful
+MUM-FIN-1,HQ-SRV1,Successful,Successful,,Successful
