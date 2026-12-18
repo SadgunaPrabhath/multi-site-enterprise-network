@@ -1,5 +1,12 @@
 # Multi-Site Enterprise Network Design and Automated Validation
 
+## Audit configuration drift and double failures
+
+Run `python audit.py` from the repository root using Python 3.11 or later. The [offline audit](audit.py) compares 549 groups of configuration controls across 24 devices with the archived running state. Nine additional mutations test whether the checker detects changes in configuration scope. Each mutation runs in a temporary copy.
+
+[GitHub Actions](.github/workflows/offline-audit.yml) retains `partitions.csv`. Every pair of failed WAN links splits the nine-router ring. Across 36 pairs, 16 to 40 of 72 directed router pairs lost connectivity. This graph calculation excludes LAN and ISP paths. It cannot measure OSPF convergence time. The Packet Tracer observations below come from the original lab.
+
+
 **Sadguna Prabhath** · Cisco Packet Tracer 9.0.1 · Python 3.11
 
 When Mumbai lost its shortest path to Hyderabad, OSPF routed traffic through London. The route cost rose from 2 to 8 and all five repeat pings reached HQ. Removing the primary HQ router briefly interrupted three paths. All seven recovered.
